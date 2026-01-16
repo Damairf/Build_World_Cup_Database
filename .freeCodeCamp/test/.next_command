@@ -297,3 +297,12 @@ git init .
 git add games.csv insert_data.sh queries.sh worldcup.sql
 git commit -m "First Commit"
 git add .
+git commit -m "First Commit"
+git branch -M Main
+git remote add origin https://github.com/Damairf/Build_World_Cup_Database.git
+git push -u origin main
+git status
+cls
+clear
+git init
+git add .
